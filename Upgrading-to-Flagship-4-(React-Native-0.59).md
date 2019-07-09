@@ -1,5 +1,3 @@
-# Upgrading to Flagship 4 (React Native 0.59)
-
 Flagship 4 upgrades React Native to version 0.59. This release includes the following features:
 
  * React Hooks
