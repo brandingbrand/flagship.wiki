@@ -38,6 +38,7 @@ If your project already has any of the following dependencies, they should be up
  * "babel-jest": "^24.8.0"
  * "metro-react-native-babel-preset": "^0.54.1"
  * "jsc-android": "241213.x.x"
+ * "react-native-webview": "^4.1.0"
 
 If you receive an error similar to "Undefined is not an object (evaluating 'RNI18n.languages')", you need to manually specify react-native-i18n
 in your package.json file so it gets linked at the init stage:
