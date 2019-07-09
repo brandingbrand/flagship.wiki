@@ -79,3 +79,15 @@ If your project adds additional scripts (these are copied into `node_modules/@br
 2. Each script can export a `preLink` and/or `postLink` function which will run before and after react-native link, respectively.
 
 In order to migrate your scripts, you'll need to break them into iOS and Android versions and then have them export preLink or postLink functions instead of `ios` and `android` functions.
+
+## Errors & Solutions
+
+### Tried to register two views with the same name RCCToolBar
+
+You likely specified a different version of react-native-navigation than used in Flagship. Make sure you have the same version in your package.json: `"react-native-navigation": "https://github.com/brandingbrand/react-native-navigation#v1"`
+
+### Undefined is not an object (evaluating 'RNI18n.languages')
+
+**Solution 1:** Add `react-native-i18n` as a dependency to package.json to make sure it gets linked appropriately:  `"react-native-i18n": "2.0.15"`
+
+**Solution 2:** Make sure you're using the correct version of `react-native-codepush` (see section above) as older versions may cause react-native link to fail silently
