@@ -33,6 +33,7 @@ In addition to upgrading your Flagship dependencies to version 4, you should upg
 
 If your project already has any of the following dependencies, they should be updated to the specified versions:
 
+ * "react-native-navigation": "https://github.com/brandingbrand/react-native-navigation#v1"
  * "@babel/core": "^7.4.5"
  * "babel-jest": "^24.8.0"
  * "metro-react-native-babel-preset": "^0.54.1"
