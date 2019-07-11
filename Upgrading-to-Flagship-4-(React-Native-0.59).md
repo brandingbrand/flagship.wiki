@@ -5,12 +5,21 @@ Flagship 4 upgrades React Native to version 0.59. This release includes the foll
  * Update Android builds to use SDK 28 (Pie)
  * Utilize JavaScriptCore framework for iOS devices
 
+**Contents**
+ * [Resources](#Resources)
+ * [A Note About Xcode 10.2](#a-note-about-xcode-102)
+ * [Dependency Changes](#dependency-changes)
+ * [react-native-code-push](#react-native-code-push)
+ * [Module Scripts](#module-scripts)
+ * [Android on Travis CI](#android-on-travis-ci)
+ * [Errors & Solutions](#errors--solutions)
+
 ## Resources
 
 * [React Native 0.59.0 Release Notes](https://github.com/facebook/react-native/releases/tag/v0.59.0)
 * [RN Project Diff 0.57.8 -> 0.59.9](https://github.com/react-native-community/rn-diff-purge/compare/release/0.57.8..release/0.59.9)
 
-## A Note About XCode 10.2
+## A Note About Xcode 10.2
 
 Flagship 4 supports XCode 10.2 and it is recommended that you upgrade to this version in order to stay up-to-date with Apple's build chain.
 
@@ -81,7 +90,7 @@ If your project adds additional scripts (these are copied into `node_modules/@br
 
 In order to migrate your scripts, you'll need to break them into iOS and Android versions and then have them export preLink or postLink functions instead of `ios` and `android` functions.
 
-## Android Travis CI
+## Android on Travis CI
 
 Travis CI has documented problems with its built-in Android components, especially when dealing with the newer versions of the Android SDK introduced in this version of React Native.
 
