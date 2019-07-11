@@ -81,6 +81,12 @@ If your project adds additional scripts (these are copied into `node_modules/@br
 
 In order to migrate your scripts, you'll need to break them into iOS and Android versions and then have them export preLink or postLink functions instead of `ios` and `android` functions.
 
+## Android Travis CI
+
+Travis CI has documented problems with its built-in Android components, especially when dealing with the newer versions of the Android SDK introduced in this version of React Native.
+
+Should you receive an error in your Android tests similar to "no emulators available", we'd recommend using the solution used by .travis.yml in the Flagship repository. The `before_install` block should stay the same, while the `script` block should be the steps used to run Android for your application.
+
 ## Errors & Solutions
 
 ### Tried to register two views with the same name RCCToolBar
