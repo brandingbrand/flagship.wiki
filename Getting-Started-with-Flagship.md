@@ -34,7 +34,7 @@ React Native cannot automatically start an Android emulator, so you'll need to d
 4. Select a virtual device and click Start to open the emulator
 5. You can then run PirateShip (see below) and it will launch on the selected emulator
 
-**Option 2: run on a physical device*
+**Option 2: run on a physical device**
 
 1. Connect an Android device to your computer via USB
 2. Open the Settings app
