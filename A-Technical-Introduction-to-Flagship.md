@@ -1,3 +1,15 @@
+- [Flagship Structure](#flagship-structure)
+- [Notable Packages](#notable-packages)
+  * [flagship](#flagship)
+  * [fsapp](#fsapp)
+  * [fscodestyle](#fscodestyle)
+  * [fscomponents](#fscomponents)
+  * [fsnetwork](#fsnetwork)
+  * [pirateship](#pirateship)
+- [Dependencies](#dependencies)
+- [Data Sources and Normalization](#data-sources-and-normalization)
+- [fscategory and fsprojectindex](#fscategory-and-fsprojectindex)
+
 ## Flagship Structure
 
 Flagship is a *mono repo*, a single code repository containing the source for multiple separately-published NPM modules. This approach was used because many of the Flagship modules have strong dependencies on each other, potentially making development a challenge if each module had its own repository. We use [Lerna](https://github.com/lerna/lerna) to manage the repository. When running Flagship locally, Lerna symlinks Flagship dependencies to their appropriate directories, allowing you to make changes to multiple packages and seeing the result in real time.
