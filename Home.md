@@ -1,1 +1,16 @@
-Welcome to the flagship wiki!
+# Start Here
+
+To learn more about the technical design of Flagship, please refer to [A Technical Introduction to Flagship](https://github.com/brandingbrand/flagship/wiki/A-Technical-Introduction-to-Flagship)
+
+To set up your development to develop a Flagship app or within Flagship itself, please read [Setting up Your Development Environment](https://github.com/brandingbrand/flagship/wiki/Setting-up-Your-Development-Environment)
+
+For instructions running the demo app within Flagship, see [Getting Started with Flagship](https://github.com/brandingbrand/flagship/wiki/Getting-Started-with-Flagship)
+
+For information regarding creating your own Flagship app, see (coming soon...!)
+
+# Flagship Upgrade Instructions
+
+These pages describe the process for upgrading your app to major releases of Flagship, which will either contain a  new version of React Native or other breaking API changes.
+
+* [Flagship 3 (React Native 0.57)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-3-(React-Native-0.57))
+* [Flagship 4 (React Native 0.59)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-4-(React-Native-0.59))
