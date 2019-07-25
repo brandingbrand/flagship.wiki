@@ -13,3 +13,7 @@ We recommend following React Native's [Getting Started](https://facebook.github.
 # Yarn
 
 We use Yarn for package management. Please refer to the [instructions on their website](https://yarnpkg.com/en/docs/install) to install Yarn.
+
+# Download an IDE
+
+We recommend (VSCode)[https://code.visualstudio.com/] for its compatibility with all major OSes, support for JavaScript and TypeScript, and community support. 
