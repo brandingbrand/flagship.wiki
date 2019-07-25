@@ -1,6 +1,6 @@
 ## Testing on iOS
 
-If you installed Xcode as part of the setup process, you have everything you need to test in an iOS simulator. Simply run PirateShip (see next section) and a simulator will automatically boot with the application.
+If you installed Xcode as part of the setup process, you have everything you need to test in an iOS simulator. Simply run ios and a simulator will automatically boot with the application.
 
 ## Testing on Android
 
@@ -26,4 +26,4 @@ React Native cannot automatically start an Android emulator, so you'll need to d
 8. From your computer, run `adb devices` which will list all physical and emulator devices and their debugging status
     * If the device isn't displayed, either the phone isn't in developer mode, USB debugging mode is disabled, or the USB mode is set to charging only
     * If the device is listed as "unauthorized", USB debugging is disabled or you haven't given the current computer permission to access your device. Try tapping "Revoke USB debugging authorizations" and then turn USB debugging off then on again and you should get a prompt to allow debugging
-    * If the device is listed as "device" debugging should be ready to go. Run `yarn run ship:run-android` (see below) and the application will run on the connected device.
+    * If the device is listed as "device" debugging should be ready to go. Run android and the application will run on the connected device.
