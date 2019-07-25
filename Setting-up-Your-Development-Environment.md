@@ -16,4 +16,4 @@ We use Yarn for package management. Please refer to the [instructions on their w
 
 # Download an IDE
 
-We recommend (VSCode)[https://code.visualstudio.com/] for its compatibility with all major OSes, support for JavaScript and TypeScript, and community support. 
+We recommend [VSCode](https://code.visualstudio.com) (free) for its compatibility with all major OSes, support for JavaScript and TypeScript, and community support. 
