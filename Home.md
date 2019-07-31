@@ -8,7 +8,7 @@ For instructions running the demo app within Flagship, see [Getting Started with
 
 For information regarding creating your own Flagship app, see (coming soon...!)
 
-# How Tos
+# How To
 
 * [Creating App Icons](https://github.com/brandingbrand/flagship/wiki/Creating-App-Icons)
 
