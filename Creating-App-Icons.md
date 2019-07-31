@@ -1,3 +1,5 @@
+App icons appear on a user's home screen and invites them to launch your application. Both Android and iOS require a number of different sizes of icons to accommodate different screen resolutions. We recommend creating a hi-res image (at least 192x192) and using a service such as [App Icon Maker](https://appiconmaker.co) to batch resize all possible sizes.
+
 # Configuration
 
 The following entry should be located in your environment file. You can substitute the location of your icon directories if you choose.
