@@ -8,6 +8,10 @@ For instructions running the demo app within Flagship, see [Getting Started with
 
 For information regarding creating your own Flagship app, see (coming soon...!)
 
+# How Tos
+
+* [Creating App Icons](https://github.com/brandingbrand/flagship/wiki/Creating-App-Icons)
+
 # Flagship Upgrade Instructions
 
 These pages describe the process for upgrading your app to major releases of Flagship, which will either contain a  new version of React Native or other breaking API changes.
