@@ -11,6 +11,7 @@ For information regarding creating your own Flagship app, see (coming soon...!)
 # How To
 
 * [Creating App Icons](https://github.com/brandingbrand/flagship/wiki/Creating-App-Icons)
+* [Creating Launch Screens](https://github.com/brandingbrand/flagship/wiki/Creating-Launch-Screens)
 
 # Flagship Upgrade Instructions
 
