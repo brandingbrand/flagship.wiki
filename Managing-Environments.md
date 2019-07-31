@@ -2,6 +2,30 @@ Flagship manages configuration settings with environment files. The files are lo
 
 Your app must have an environment named `env.prod.js`, as this is the default environment when running the app. You may have any number of other named environments.
 
+- [Selecting the Environment](#selecting-the-environment)
+  * [Command Line](#command-line)
+  * [Environment Switcher](#environment-switcher)
+- [Using Environments in your App](#using-environments-in-your-app)
+- [Built in Configurations](#built-in-configurations)
+  * [name (required)](#name--required-)
+  * [displayName (required)](#displayname--required-)
+  * [associatedDomains](#associateddomains)
+  * [disableDevFeature](#disabledevfeature)
+  * [codepush](#codepush)
+  * [zendeskChat](#zendeskchat)
+  * [firebase](#firebase)
+  * [exceptionDomains](#exceptiondomains)
+  * [enabledCapabilitiesIOS](#enabledcapabilitiesios)
+  * [entitlmentsFileIOS (required)](#entitlmentsfileios--required-)
+  * [usageDescriptionIOS (required)](#usagedescriptionios--required-)
+  * [bundleIds (required)](#bundleids--required-)
+  * [appIconDir (required)](#appicondir--required-)
+  * [launchScreen (required)](#launchscreen--required-)
+  * [urlScheme](#urlscheme)
+  * [sentry](#sentry)
+  * [targetedDevices](#targeteddevices)
+  * [adobeAnalytics](#adobeanalytics)
+
 # Selecting the Environment
 
 ## Command Line
