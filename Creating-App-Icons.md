@@ -17,11 +17,11 @@ The specified Android directory (assets/appIcon/android in this example) should 
 
 |folder|dimensions|
 |------|----------|
-|hdpi|72x72|
-|mdpi|48x48|
-|xhdpi|96x96|
-|xxhdpi|144x144|
-|xxxhdpi|192x192|
+|mipmap-hdpi|72x72|
+|mipmap-mdpi|48x48|
+|mipmap-xhdpi|96x96|
+|mipmap-xxhdpi|144x144|
+|mipmap-xxxhdpi|192x192|
 
 Once complete, your folder structure should look as seen here:
 
