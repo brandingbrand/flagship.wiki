@@ -6,7 +6,7 @@ To set up your development to develop a Flagship app or within Flagship itself, 
 
 For instructions running the demo app within Flagship, see [Getting Started with Flagship](https://github.com/brandingbrand/flagship/wiki/Getting-Started-with-Flagship)
 
-For information regarding creating your own Flagship app, see (coming soon...!)
+For information regarding creating your own Flagship app, see [Creating a Flagship App](https://github.com/brandingbrand/flagship/wiki/Creating-a-Flagship-App).
 
 # How To
 
