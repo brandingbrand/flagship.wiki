@@ -2,6 +2,7 @@
 * [Flagship Technical Introduction](https://github.com/brandingbrand/flagship/wiki/A-Technical-Introduction-to-Flagship)
 * [Setting up Your Development Environment](https://github.com/brandingbrand/flagship/wiki/Setting-up-Your-Development-Environment)
 * [Getting Started with Flagship](https://github.com/brandingbrand/flagship/wiki/Getting-Started-with-Flagship)
+* [Creating a Flagship App](https://github.com/brandingbrand/flagship/wiki/Creating-a-Flagship-App)
 
 **How To**
 * [Managing Environments](https://github.com/brandingbrand/flagship/wiki/Managing-Environments)
