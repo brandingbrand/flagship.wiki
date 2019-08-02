@@ -13,6 +13,7 @@ For information regarding creating your own Flagship app, see [Creating a Flagsh
 * [Managing Environments](https://github.com/brandingbrand/flagship/wiki/Managing-Environments)
 * [Creating App Icons](https://github.com/brandingbrand/flagship/wiki/Creating-App-Icons)
 * [Creating Launch Screens](https://github.com/brandingbrand/flagship/wiki/Creating-Launch-Screens)
+* [Signing Your Apps](https://github.com/brandingbrand/flagship/wiki/Signing-Your-Apps)
 
 # Flagship Upgrade Instructions
 
