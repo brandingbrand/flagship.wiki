@@ -8,6 +8,7 @@
 * [Managing Environments](https://github.com/brandingbrand/flagship/wiki/Managing-Environments)
 * [Creating App Icons](https://github.com/brandingbrand/flagship/wiki/Creating-App-Icons)
 * [Creating Launch Screens](https://github.com/brandingbrand/flagship/wiki/Creating-Launch-Screens)
+* [Signing Your Apps](https://github.com/brandingbrand/flagship/wiki/Signing-Your-Apps)
 
 **Flagship Releases**
 * [Flagship 4 (RN 0.59)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-4-(React-Native-0.59))
