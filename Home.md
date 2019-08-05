@@ -10,6 +10,7 @@ For information regarding creating your own Flagship app, see [Creating a Flagsh
 
 # How To
 
+* [Running Flagship Apps](https://github.com/brandingbrand/flagship/wiki/Running-Flagship-Apps)
 * [Managing Environments](https://github.com/brandingbrand/flagship/wiki/Managing-Environments)
 * [Creating App Icons](https://github.com/brandingbrand/flagship/wiki/Creating-App-Icons)
 * [Creating Launch Screens](https://github.com/brandingbrand/flagship/wiki/Creating-Launch-Screens)
