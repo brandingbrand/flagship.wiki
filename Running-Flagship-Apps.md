@@ -1,3 +1,15 @@
+**Contents**
+- [Step 1: Yarn](#step-1--yarn)
+- [Step 2: TypeScript Compiler (TSC)](#step-2--typescript-compiler--tsc-)
+- [Step 3: Init](#step-3--init)
+- [Step 4: Run the App](#step-4--run-the-app)
+  * [iOS](#ios)
+    + [Simulator](#simulator)
+    + [Physical Device](#physical-device)
+  * [Android](#android)
+    + [Emulator](#emulator)
+    + [Physical Device](#physical-device-1)
+
 # Step 1: Yarn
 
 Flagship and Flagship apps use Yarn for dependency management. Simply run `yarn` in the project root to make sure that your project's dependencies are up-to-date.
