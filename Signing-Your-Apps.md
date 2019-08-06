@@ -30,7 +30,7 @@ All paths should be relative to the `env` directory.
 The script to sign your app is located in `node_modules/@brandingbrand/flagship/dist/add-keys-ios-internal.js` and should be run as follows:
 
 ```bash
-node ../../node_modules/@brandingbrand/flagship/dist/add-keys-ios-internal.js
+node node_modules/@brandingbrand/flagship/dist/add-keys-ios-internal.js
 ```
 
 This script requires one environment variable, `DISTRIBUTION_CERT_PASS`. This should be the password used when the .p12 file was exported from Keychain Access.
@@ -61,7 +61,7 @@ For more information regarding the keystore file and alias, refer to React Nativ
 The script to sign your Android project is located in `node_modules/@brandingbrand/flagship/dist/add-keys-android-internal.js` and should be run as follows:
 
 ```bash
-node ../../node_modules/@brandingbrand/flagship/dist/add-keys-android-internal.js
+node node_modules/@brandingbrand/flagship/dist/add-keys-android-internal.js
 ```
 
 The script requires two environment variables, `STORE_PASSWORD` and `KEY_PASSWORD`. You will have been prompted to provide these values when you generated your keystore. Again, refer to the aforementioned RN documentation for more information.
