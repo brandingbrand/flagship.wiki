@@ -37,6 +37,18 @@ The init script does the following:
 - Adds native dependencies using Cocoapods (iOS) and Gradle (Android).
 - Registers your environment files and generates `env.js` for the current selected environment.
 
+You can manually run init as follows: `./node_modules/.bin/flagship init`
+
+However, we recommend adding a convenience script to your project's package.json that wraps the script with a clean step that removes the ios and android directories ahead of time. (This already exists in projects created with the Flagship Project Template.)
+
+```
+"scripts": {
+  "init": "flagship clean && flagship init native"
+}
+```
+
+This would be run as follows: `yarn run init`
+
 # Step 4: Run the App
 
 ## iOS
