@@ -1,5 +1,9 @@
 You'll need a Mac with Xcode to build iOS applications. Windows and Linux computers can be used to develop Android applications.
 
+# Homebrew
+
+Homebrew is a popular package manager for Mac OS and is utilized as part of React Native's setup documentation. While not mandatory, Homebrew makes installing dependencies such as Node and Cocoapoads extremely easy. Refer to the [Homebrew website](https://brew.sh/) for instructions.
+
 # React Native, Xcode, and Android Studio
 
 We recommend following React Native's [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html) guide for installing all necessary applications and frameworks.
@@ -13,6 +17,10 @@ We recommend following React Native's [Getting Started](https://facebook.github.
 # Yarn
 
 We use Yarn for package management. Please refer to the [instructions on their website](https://yarnpkg.com/en/docs/install) to install Yarn.
+
+# CocoaPods
+
+CocoaPods is the standard library for managing dependencies within iOS projects. Refer to their [website](https://cocoapods.org/) or use Homebrew: `brew install cocoapods`.
 
 # Download an IDE
 
