@@ -17,12 +17,19 @@ We recommend following React Native's [Getting Started](https://facebook.github.
 Once complete, please verify that you have all of the necessary software installed:
 
 ✔ Yarn
+
 ✔ Node
+
 ✔ Watchman
+
 ✔ OpenJDK or standard JDK
+
 ✔ React Native CLI
+
 ✔ Xcode (iOS development)
+
 ✔ Android SDK (Android development)
+
 ✔ Android Studio (Android development)
 
 # CocoaPods
