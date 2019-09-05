@@ -1,3 +1,10 @@
+**Contents**
+- [Homebrew](#homebrew)
+- [React Native, Xcode, and Android Studio](#react-native--xcode--and-android-studio)
+- [iOS Simulator](#ios-simulator)
+- [CocoaPods](#cocoapods)
+- [Download an IDE](#download-an-ide)
+
 You'll need a Mac with Xcode to build iOS applications. Windows and Linux computers can be used to develop Android applications.
 
 # Homebrew
@@ -33,6 +40,15 @@ Once complete, please verify that you have all of the necessary software install
 ✔ Android SDK (Android development)
 
 ✔ Android Studio (Android development)
+
+# iOS Simulator
+
+If this is your first time installing Xcode, you'll need to install at least one simulator.
+
+1. Open Xcode
+2. Navigate to Xcode > Preferences
+3. Click on the Components tab
+4. Click the download tab for the version of the simulator that you wish to install (this will typically be the latest version of iOS)
 
 # CocoaPods
 
