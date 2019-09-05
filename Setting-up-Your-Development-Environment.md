@@ -28,6 +28,8 @@ Once complete, please verify that you have all of the necessary software install
 
 ✔ Xcode (iOS development)
 
+✔ Xcode Command Line Tools (these will be installed the first time you launch Xcode)
+
 ✔ Android SDK (Android development)
 
 ✔ Android Studio (Android development)
