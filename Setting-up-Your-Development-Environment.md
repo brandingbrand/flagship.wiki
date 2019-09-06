@@ -22,6 +22,8 @@ We recommend following React Native's [Getting Started](https://facebook.github.
 1. Follow the steps in the "Installing Dependencies" section
 1. Repeat for all mobile OSes you wish to use
 
+![image](https://user-images.githubusercontent.com/2915629/64447074-7ce55c00-d0a8-11e9-9e3e-bc604d4421f7.png)
+
 Once complete, please verify that you have all of the necessary software installed:
 
 ✔ Yarn
