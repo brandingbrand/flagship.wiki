@@ -30,7 +30,7 @@ Once complete, please verify that you have all of the necessary software install
 
 ✔ Watchman
 
-✔ OpenJDK or standard JDK
+✔ OpenJDK or Oracle JDK
 
 ✔ React Native CLI
 
