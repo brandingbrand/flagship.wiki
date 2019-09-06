@@ -41,6 +41,29 @@ Once complete, please verify that you have all of the necessary software install
 
 ✔ Android Studio (Android development)
 
+# Xcode Configuration
+
+From your terminal, run the following:
+
+```
+xcode-select -p
+```
+
+The output should be the path to an Xcode app, as in the following example:
+
+```
+$ xcode-select -p
+/Applications/Xcode10.3.app/
+```
+
+(There may be a /Contents/Developer at the end of the path, that's OK!)
+
+If the output does not point to an Xcode app, run the following:
+
+```
+sudo xcode-select -s /Applications/Xcode.app
+```
+
 # iOS Simulator
 
 If this is your first time installing Xcode, you'll need to install at least one simulator.
