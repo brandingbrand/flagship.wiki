@@ -16,9 +16,11 @@ For information regarding creating your own Flagship app, see [Creating a Flagsh
 * [Creating Launch Screens](https://github.com/brandingbrand/flagship/wiki/Creating-Launch-Screens)
 * [Signing Your Apps](https://github.com/brandingbrand/flagship/wiki/Signing-Your-Apps)
 
-# Flagship Upgrade Instructions
+# Major Flagship Releases
 
 These pages describe the process for upgrading your app to major releases of Flagship, which will either contain a  new version of React Native or other breaking API changes.
 
-* [Flagship 3 (React Native 0.57)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-3-(React-Native-0.57))
+* [Flagship 6](https://github.com/brandingbrand/flagship/wiki/Flagship-6)
+* [Flagship 5](https://github.com/brandingbrand/flagship/wiki/Flagship-5)
 * [Flagship 4 (React Native 0.59)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-4-(React-Native-0.59))
+* [Flagship 3 (React Native 0.57)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-3-(React-Native-0.57))
