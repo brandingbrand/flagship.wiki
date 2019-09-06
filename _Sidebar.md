@@ -11,6 +11,8 @@
 * [Creating Launch Screens](https://github.com/brandingbrand/flagship/wiki/Creating-Launch-Screens)
 * [Signing Your Apps](https://github.com/brandingbrand/flagship/wiki/Signing-Your-Apps)
 
-**Flagship Releases**
+**Major Releases**
+* [Flagship 6](https://github.com/brandingbrand/flagship/wiki/Flagship-6)
+* [Flagship 5](https://github.com/brandingbrand/flagship/wiki/Flagship-5)
 * [Flagship 4 (RN 0.59)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-4-(React-Native-0.59))
 * [Flagship 3 (RN 0.57)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-3-(React-Native-0.57))
