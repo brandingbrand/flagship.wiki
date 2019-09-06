@@ -1,0 +1,3 @@
+This release [contains a fix](https://github.com/brandingbrand/flagship/commit/0f9447fcfc7ea9b09e2a32bf1cce25ca97d4d7ea) for when original prices are displayed next to sale prices in the ProductItem component. Due to improper object comparison, a price may appear as being on sale even if the current price and original price were the same value.
+
+While this fixes improper behavior, the change may affect how prices are displayed in existing implementations of ProductItem, so we decided to declare this a breaking change.
