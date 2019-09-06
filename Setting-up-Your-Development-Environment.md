@@ -76,6 +76,8 @@ If this is your first time installing Xcode, you'll need to install at least one
 3. Click on the Components tab
 4. Click the download tab for the version of the simulator that you wish to install (this will typically be the latest version of iOS)
 
+![image](https://user-images.githubusercontent.com/2915629/64448713-55908e00-d0ac-11e9-928a-690bcd9cfa0f.png)
+
 # CocoaPods
 
 CocoaPods is the standard library for managing dependencies within iOS projects. Refer to their [website](https://cocoapods.org/) or use Homebrew: `brew install cocoapods`.
