@@ -12,7 +12,9 @@ buildConfig: {
     appleCert: '../path/to/apple.cer',
     distCert: '../path/to/dist.cer',
     distP12: '../path/to/dist.p12',
-    profilesDir: '../path/to/profiles'
+    profilesDir: '../path/to/profiles',
+    provisioningProfileName: 'profile name',
+    exportTeamId: 'DEVELOPER_TEAM_ID'
   }
 },
 ```
@@ -24,6 +26,10 @@ All paths should be relative to the `env` directory.
 **distCert** and **distP12** should be paths to the .cer and .p12 files created through the Apple Developer website for your app.
 
 **profilesDir** should be a path to a *directory* (not individual file) containing the Provisioning Profile(s) for your app as created through the Apple Developer website.
+
+**provisioningProfileName** is the name of the provisioning profile to use. This should be the name defined when configured in Apple Developer, not the file name.
+
+**exportTeamId** is the Apple identifier for your organization. It's a 10-character alphanumeric string.
 
 ## Script
 
