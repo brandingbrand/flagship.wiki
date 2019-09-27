@@ -20,6 +20,7 @@ For information regarding creating your own Flagship app, see [Creating a Flagsh
 
 These pages describe the process for upgrading your app to major releases of Flagship, which will either contain a  new version of React Native or other breaking API changes.
 
+* [Flagship 7](https://github.com/brandingbrand/flagship/wiki/Flagship-7)
 * [Flagship 6](https://github.com/brandingbrand/flagship/wiki/Flagship-6)
 * [Flagship 5](https://github.com/brandingbrand/flagship/wiki/Flagship-5)
 * [Flagship 4 (React Native 0.59)](https://github.com/brandingbrand/flagship/wiki/Upgrading-to-Flagship-4-(React-Native-0.59))
