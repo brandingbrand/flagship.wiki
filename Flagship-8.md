@@ -4,4 +4,6 @@ This has been versioned as a breaking change in Flagship because an up-to-date v
 
 You can check your version of CocoaPods by running `pod --version`. The latest version is 1.8.4 as of this writing. You can update to the latest version by running `brew upgrade cocoapods` (if installed using Homebrew) or `gem update cocoapods` (if installed using RubyGems).
 
+Note: if you receive an error similar to "Concurrent::Promises is not found," you can correct this by manually installing Concurrent Ruby: `gem install concurrent-ruby`.
+
 [Relevant Flagship PR](https://github.com/brandingbrand/flagship/pull/979)
