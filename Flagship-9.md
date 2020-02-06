@@ -18,3 +18,26 @@ For a comprehensive list of changes to React Native, please refer to the officia
 React Native Navigation v2 introduced a brand new API that will break apps using v1. One of the biggest changes is that the Navigator can be imported directly from react-native-navigation instead of being passed through as a prop of screen-level components.
 
 Please refer to their Screen documentation: https://wix.github.io/react-native-navigation/#/docs/screen-api
+
+The main difference is that when you push or do similar screen transitions, it should look like:
+
+```
+navigator.push({
+  component: {
+    name: 'Home'
+  }
+});
+```
+
+when before it was
+
+```
+navigator.push({
+  screen: 'Home'
+});
+```
+
+Navigator should be imported from @brandingbrand/fsapp instead of react-native-navigation. A number of functions have been converted to work with react-native-navigation 3, but will give deprecation warnings instructing you how to use the updated syntax.
+
+handleDeepLink and setOnNavigator event no longer are part of react-native-navigation, so you'll need to handle those transitions some other way and use the new events:
+https://wix.github.io/react-native-navigation/#/docs/events
