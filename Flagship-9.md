@@ -12,6 +12,7 @@ For a comprehensive list of changes to React Native, please refer to the officia
 * Android libraries have been migrated to AndroidX (https://facebook.github.io/react-native/blog/2019/07/03/version-60#androidx-support)
 * Introduces auto linking for native dependencies (https://github.com/react-native-community/cli/blob/master/docs/autolinking.md)
 * WebView, NetInfo, and Geolocation have been extracted from the RN core (https://facebook.github.io/react-native/blog/2019/07/03/version-60#lean-core-removals)
+* Introduces Fast Refresh, a feature that unifies and replaces Live Reloading and Hot Reloading with better functionality
 
 ## React Native Navigation 4
 
