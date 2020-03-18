@@ -46,3 +46,7 @@ https://wix.github.io/react-native-navigation/#/docs/events
 ## iOS Launch Screens: XIB to Storyboard
 
 Due to changes in React Native Navigation, .xib launch screens need to be converted to storyboards. If this has not been completed, Flagship will throw a warning and use the generic Flagship launch screen. This must be performed in Xcode; you may be able to copy and paste assets between your XIB and new Storyboard depending on the complexity of the file.
+
+## TypeScript 
+
+TypeScript has been updated to 3.7.2. While this shouldn't introduce breaking changes, due to improved checks it may throw errors if types have not been properly implemented in your project.
