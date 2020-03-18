@@ -42,3 +42,7 @@ Navigator should be imported from @brandingbrand/fsapp instead of react-native-n
 
 handleDeepLink and setOnNavigator event no longer are part of react-native-navigation, so you'll need to handle those transitions some other way and use the new events:
 https://wix.github.io/react-native-navigation/#/docs/events
+
+## iOS Launch Screens: XIB to Storyboard
+
+Due to changes in React Native Navigation, .xib launch screens need to be converted to storyboards. If this has not been completed, Flagship will throw a warning and use the generic Flagship launch screen. This must be performed in Xcode; you may be able to copy and paste assets between your XIB and new Storyboard depending on the complexity of the file.
