@@ -1,5 +1,3 @@
-# Please note that this article references an upcoming Flagship release and should not be considered final or complete.
-
 Flagship 9 introduces the following major changes:
 * React Native upgraded from version 0.59 to version 0.61
 * React Native Navigation upgraded from version 1 to version 4
@@ -46,6 +44,22 @@ https://wix.github.io/react-native-navigation/#/docs/events
 ## iOS Launch Screens: XIB to Storyboard
 
 Due to changes in React Native Navigation, .xib launch screens need to be converted to storyboards. If this has not been completed, Flagship will throw a warning and use the generic Flagship launch screen. This must be performed in Xcode; you may be able to copy and paste assets between your XIB and new Storyboard depending on the complexity of the file.
+
+## RN 60 Auto-Linking
+
+React Native 0.60 introduced a new API for third-party libraries that include native dependencies so they can be installed without manual intervention.
+
+As part of your upgrade to Flagship 9, you should review your third party modules that have native libraries and check to see if they've released newer versions that support auto-linking. If so, you should upgrade to these versions and remove any manual linking scripts that you've created.
+
+Modules that do not support auto-linking will continue to work as they did prior to RN 60.
+
+Please refer to the RN documentation for more information: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md
+
+## AndroidX
+
+React Native 0.60 upgrades Android dependencies to AndroidX, which is a new set of Android support libraries that have a more consistent naming convention and versioning scheme. Flagship 9 includes Jetifier, which is a tool that automatically runs through your project's node_modules and updates Android dependencies to the appropriate AndroidX version. Jetifier should take care of everything by itself, but if by chance you do run into Android library issues this is a likely culprit.
+
+Review RN's documentation regarding AndroidX here: https://reactnative.dev/blog/2019/07/03/version-60#androidx-support
 
 ## TypeScript 
 
