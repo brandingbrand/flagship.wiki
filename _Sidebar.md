@@ -12,6 +12,7 @@
 * [Signing Your Apps](https://github.com/brandingbrand/flagship/wiki/Signing-Your-Apps)
 
 **Major Releases**
+* [Flagship 9](https://github.com/brandingbrand/flagship/wiki/Flagship-9)
 * [Flagship 8](https://github.com/brandingbrand/flagship/wiki/Flagship-8)
 * [Flagship 7](https://github.com/brandingbrand/flagship/wiki/Flagship-7)
 * [Flagship 6](https://github.com/brandingbrand/flagship/wiki/Flagship-6)
