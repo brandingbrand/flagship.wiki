@@ -1,3 +1,13 @@
+**Contents**
+- [Tooling Updates](#tooling-updates)
+- [React Native 0.60 & 0.61](#react-native-060---061)
+- [React Native Navigation 4](#react-native-navigation-4)
+- [iOS Launch Screens: XIB to Storyboard](#ios-launch-screens--xib-to-storyboard)
+- [RN 60 Auto-Linking](#rn-60-auto-linking)
+- [AndroidX](#androidx)
+- [TypeScript](#typescript)
+- [Upgrade Instructions](#upgrade-instructions)
+
 Flagship 9 introduces the following major changes:
 * React Native upgraded from version 0.59 to version 0.61
 * React Native Navigation upgraded from version 1 to version 4
@@ -67,4 +77,38 @@ Review RN's documentation regarding AndroidX here: https://reactnative.dev/blog/
 
 ## TypeScript 
 
-TypeScript has been updated to 3.7.2. While this shouldn't introduce breaking changes, due to improved checks it may throw errors if types have not been properly implemented in your project.
+TypeScript has been updated to 3.7.2. While this shouldn't introduce breaking changes, due to improved checks it may throw errors if types have not been properly implemented in your project. This also introduces new features such as optional changing and null coalescing.
+
+## Upgrade Instructions
+
+**1. Update your project's dependencies to the following:**
+
+* @brandingbrand/flagship*: "^9.0.0"
+* "react": "16.11.0",
+* "react-native": "0.61.5"
+* "@babel/core": "^7.6.2",
+* "@babel/runtime": "^7.6.2",
+* "metro-react-native-babel-preset": "^0.56.0",
+* "typescript": "~3.7.2"
+
+**2. Check for moved dependencies:**
+
+React Native moved the following out of the RN core and into separate dependencies managed by the react-native-community project:
+
+* NetInfo (react-native-community/netinfo)
+* WebView (react-native-community/webview)
+* Geolocation (react-native-community/geolocation)
+
+**3. Check for updated third-party modules**
+
+Review the packages that your project uses that may include native libraries. Check to see if the packages have released versions that support RN 0.60 autolinking; if so, upgrade to that version and remove custom code from your project for manually integrating the dependency.
+
+**4. Convert your custom launch screen to a Storyboard file**
+
+If your project has a custom iOS launch screen in the .xib format, it needs to be converted to a Storyboard file. This can typically be achieved by creating a new Storyboard file in Xcode and then copying the UI elements from your .xib board to the new Storyboard.
+
+**5. Update app navigation to support React Native Navigation 4**
+
+See the above section regarding React Native Navigation 4 for instructions regarding this task.
+
+**6. Launch your app and test!**
