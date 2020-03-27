@@ -2,6 +2,10 @@ Flagship 9 introduces the following major changes:
 * React Native upgraded from version 0.59 to version 0.61
 * React Native Navigation upgraded from version 1 to version 4
 
+## Tooling Updates
+
+Please note that Xcode 11+ is **mandatory** for using Flagship 9.
+
 ## React Native 0.60 & 0.61
 
 For a comprehensive list of changes to React Native, please refer to the official release notes: https://github.com/react-native-community/releases/blob/master/CHANGELOG.md
