@@ -16,11 +16,11 @@ For a comprehensive list of changes to React Native, please refer to the officia
 
 ## React Native Navigation 4
 
-React Native Navigation v2 introduced a brand new API that will break apps using v1. One of the biggest changes is that the Navigator can be imported directly from react-native-navigation instead of being passed through as a prop of screen-level components.
+React Native Navigation v2 introduced a brand new API that will break apps using v1. One of the biggest changes is that Navigation can be imported directly from react-native-navigation instead of being passed through as a prop of screen-level components.
 
 Please refer to their Screen documentation: https://wix.github.io/react-native-navigation/#/docs/screen-api
 
-The main difference is that when you push or do similar screen transitions, it should look like:
+Flagship has created its own Navigator object that offers similar functionality to the previous one, along with compatibility with web. The main difference is that when you push or do similar screen transitions, it should look like:
 
 ```
 navigator.push({
