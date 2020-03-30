@@ -95,6 +95,12 @@ TypeScript has been updated to 3.7.2. While this shouldn't introduce breaking ch
 
 ## Upgrade Instructions
 
+**0. Upgrade local TypeScript**
+
+Upgrade your globally installed version of TypeScript to the same as used by Flagship to avoid conflicts:
+
+`npm install -g typescript@3.7.4`
+
 **1. Update your project's dependencies to the following:**
 
 * @brandingbrand/flagship and all @brandingbrand/fs* dependencies "^9.0.0"
