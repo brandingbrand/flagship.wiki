@@ -4,6 +4,7 @@
 - [React Native Navigation 4](#react-native-navigation-4)
 - [iOS Launch Screens: XIB to Storyboard](#ios-launch-screens--xib-to-storyboard)
 - [RN 60 Auto-Linking](#rn-60-auto-linking)
+- [Flagship forceLink](#flagship-forcelink)
 - [AndroidX](#androidx)
 - [TypeScript](#typescript)
 - [Upgrade Instructions](#upgrade-instructions)
@@ -69,6 +70,19 @@ Modules that do not support auto-linking will continue to work as they did prior
 
 Please refer to the RN documentation for more information: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md
 
+## Flagship forceLink
+
+Because of the aforementioned changes to linking in React Native, Flagship will no longer auto-link all installed dependencies. Instead, you must define which dependencies should be manually linked in your project's package.json file as such:
+
+```
+"flagship": {
+  "forceLink": [
+    "react-native-restart",
+    ...
+  ]
+}
+```
+
 ## AndroidX
 
 React Native 0.60 upgrades Android dependencies to AndroidX, which is a new set of Android support libraries that have a more consistent naming convention and versioning scheme. Flagship 9 includes Jetifier, which is a tool that automatically runs through your project's node_modules and updates Android dependencies to the appropriate AndroidX version. Jetifier should take care of everything by itself, but if by chance you do run into Android library issues this is a likely culprit.
@@ -103,12 +117,25 @@ React Native moved the following out of the RN core and into separate dependenci
 
 Review the packages that your project uses that may include native libraries. Check to see if the packages have released versions that support RN 0.60 autolinking; if so, upgrade to that version and remove custom code from your project for manually integrating the dependency.
 
-**4. Convert your custom launch screen to a Storyboard file**
+**4. Add forceLink to package.json**
+
+You'll need to add a `flagship.forceLink` property to your project's package.json that contains the names of all third party modules that still need to be linked by React Native. (These are the modules that don't support RN 60 auto-linking.) You'll need to include `react-native-restart` for Flagship dev mode to work.
+
+```
+"flagship": {
+  "forceLink": [
+    "react-native-restart",
+    // ...add additional modules here...
+  ]
+}
+```
+
+**5. Convert your custom launch screen to a Storyboard file**
 
 If your project has a custom iOS launch screen in the .xib format, it needs to be converted to a Storyboard file. This can typically be achieved by creating a new Storyboard file in Xcode and then copying the UI elements from your .xib board to the new Storyboard.
 
-**5. Update app navigation to support React Native Navigation 4**
+**6. Update app navigation to support React Native Navigation 4**
 
 See the above section regarding React Native Navigation 4 for instructions regarding this task.
 
-**6. Launch your app and test!**
+**7. Launch your app and test!**
