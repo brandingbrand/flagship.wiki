@@ -138,4 +138,13 @@ If your project has a custom iOS launch screen in the .xib format, it needs to b
 
 See the above section regarding React Native Navigation 4 for instructions regarding this task.
 
+**6. Update Travis configuration (if applicable)**
+
+If you're using Travis CI, update your travis.yml file to specify Xcode 11 for your iOS tests:
+
+```
+- osx_image: xcode10.1
++ osx_image: xcode11.3
+```
+
 **7. Launch your app and test!**
