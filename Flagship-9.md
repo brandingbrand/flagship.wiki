@@ -98,11 +98,11 @@ TypeScript has been updated to 3.7.2. While this shouldn't introduce breaking ch
 **1. Update your project's dependencies to the following:**
 
 * @brandingbrand/flagship and all @brandingbrand/fs* dependencies "^9.0.0"
-* "react": "16.11.0",
+* "react": "~16.11.0",
 * "react-native": "0.61.5"
-* "@babel/core": "^7.6.2",
-* "@babel/runtime": "^7.6.2",
-* "metro-react-native-babel-preset": "^0.56.0",
+* "@babel/core": "^7.7.2",
+* "@babel/runtime": "^7.5.5",
+* "metro-react-native-babel-preset": "^0.57.0",
 * "typescript": "~3.7.2"
 
 **2. Check for moved dependencies:**
