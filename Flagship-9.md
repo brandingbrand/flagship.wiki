@@ -106,8 +106,8 @@ Upgrade your globally installed version of TypeScript to the same as used by Fla
 * @brandingbrand/flagship and all @brandingbrand/fs* dependencies "^9.0.0"
 * "react": "~16.11.0",
 * "react-native": "0.61.5"
-* "@babel/core": "^7.7.2",
-* "@babel/runtime": "^7.5.5",
+* "@babel/core": "~7.7.2",
+* "@babel/runtime": "~7.5.5",
 * "metro-react-native-babel-preset": "^0.57.0",
 * "typescript": "~3.7.2"
 
