@@ -56,6 +56,11 @@ Navigator should be imported from @brandingbrand/fsapp instead of react-native-n
 handleDeepLink and setOnNavigator event no longer are part of react-native-navigation, so you'll need to handle those transitions some other way and use the new events:
 https://wix.github.io/react-native-navigation/#/docs/events
 
+Some additional migration direction can be found here:
+https://github.com/wix/react-native-navigation/blob/b174bcacbbf144e0e332e50e6183b6aea0e3bee6/website/docs/options-migration.mdx
+
+If you were registering an additional component with Redux this is no longer supported, but you can manually wrap the component in a Provider from react-redux.
+
 ## iOS Launch Screens: XIB to Storyboard
 
 Due to changes in React Native Navigation, .xib launch screens need to be converted to storyboards. If this has not been completed, Flagship will throw a warning and use the generic Flagship launch screen. This must be performed in Xcode; you may be able to copy and paste assets between your XIB and new Storyboard depending on the complexity of the file.
@@ -89,6 +94,9 @@ React Native 0.60 upgrades Android dependencies to AndroidX, which is a new set 
 
 Review RN's documentation regarding AndroidX here: https://reactnative.dev/blog/2019/07/03/version-60#androidx-support
 
+Most recent Android packages should work out of the box, however some older packages might not work.
+If the packages can't be upgraded you can have a script to try to upgrade these versions for a possible workaround. After running init, change the compileSdkVersion, buildToolsVersion, targetSdkVersion properties of each of the old package's android/build.gradle to match the root project.
+
 ## TypeScript 
 
 TypeScript has been updated to 3.7.2. While this shouldn't introduce breaking changes, due to improved checks it may throw errors if types have not been properly implemented in your project. This also introduces new features such as optional changing and null coalescing.
@@ -109,7 +117,12 @@ Upgrade your globally installed version of TypeScript to the same as used by Fla
 * "@babel/core": "~7.7.2",
 * "@babel/runtime": "~7.5.5",
 * "metro-react-native-babel-preset": "^0.57.0",
-* "typescript": "~3.7.2"
+* "typescript": "~3.7.2",
+* "react-redux": "^7.0.0"
+
+devDependencies:
+* "@react-native-community/cli-platform-ios": "3.0.0",
+* "@types/react-redux": "^7.1.1",
 
 **2. Check for moved dependencies:**
 
