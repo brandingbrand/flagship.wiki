@@ -88,6 +88,30 @@ Because of the aforementioned changes to linking in React Native, Flagship will 
 }
 ```
 
+## A Note about React Native Restart
+
+If your project doesn't rely on react-native-restart beyond the developer menu that's included out of the box with Flagship, then the aforementioned instructions should work. However, if your project explicitly includes react-native-restart, you'll need to make a few extra changes:
+
+1. Update your react-native-restart dependency in package.json to the following branch, which fixes a bug identified in the package's Android code:
+
+```
+"react-native-restart": "git+https://github.com/brandingbrand/react-native-restart#v0.0.13-hotfix"
+```
+
+2. Add a react-native.config.js to your project's root, or update your existing one, to specify that react-native-restart shouldn't be autolinked:
+
+```
+module.exports = {
+    dependencies: {
+        'react-native-restart': {
+            platforms: {
+                android: null
+            }
+        }
+    }
+}
+```
+
 ## AndroidX
 
 React Native 0.60 upgrades Android dependencies to AndroidX, which is a new set of Android support libraries that have a more consistent naming convention and versioning scheme. Flagship 9 includes Jetifier, which is a tool that automatically runs through your project's node_modules and updates Android dependencies to the appropriate AndroidX version. Jetifier should take care of everything by itself, but if by chance you do run into Android library issues this is a likely culprit.
