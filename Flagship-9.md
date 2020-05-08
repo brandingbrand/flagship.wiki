@@ -5,6 +5,7 @@
 - [iOS Launch Screens: XIB to Storyboard](#ios-launch-screens--xib-to-storyboard)
 - [RN 60 Auto-Linking](#rn-60-auto-linking)
 - [Flagship forceLink](#flagship-forcelink)
+- [A Note about React Native Restart](#a-note-about-react-native-restart)
 - [AndroidX](#androidx)
 - [TypeScript](#typescript)
 - [Upgrade Instructions](#upgrade-instructions)
