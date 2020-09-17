@@ -87,7 +87,33 @@ WRITE_CONTACTS
 WRITE_EXTERNAL_STORAGE
 ```
 
-## 3. Update Code
+## 3. Remove Duplicate Usage Descriptions
+
+Review your configuration files for instances of `usageDescriptionIOS`. Remove any entries for permission-related values such as `NSAppleMusicUsageDescription` and `NSCameraUsageDescription` as these will be added automatically by Flagship when you opt-into these permissions via the `permissions` config.
+
+Permissions v2 automatically handles the following usage description types:
+
+```
+NSAppleMusicUsageDescription
+NSBluetoothAlwaysUsageDescription
+NSBluetoothPeripheralUsageDescription
+NSCalendarsUsageDescription
+NSCameraUsageDescription
+NSContactsUsageDescription
+NSFaceIDUsageDescription
+NSLocationAlwaysAndWhenInUseUsageDescription
+NSLocationAlwaysUsageDescription
+NSLocationWhenInUseUsageDescription
+NSMicrophoneUsageDescription
+NSMotionUsageDescription
+NSPhotoLibraryUsageDescription
+NSRemindersUsageDescription
+NSSpeechRecognitionUsageDescription
+NSSiriUsageDescription
+NSUserTrackingUsageDescription
+```
+
+## 4. Update Code
 
 Permissions v2 has an updated API which is described in their README: https://github.com/react-native-community/react-native-permissions#api
 
