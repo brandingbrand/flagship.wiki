@@ -10,6 +10,8 @@
 * [Creating App Icons](https://github.com/brandingbrand/flagship/wiki/Creating-App-Icons)
 * [Creating Launch Screens](https://github.com/brandingbrand/flagship/wiki/Creating-Launch-Screens)
 * [Signing Your Apps](https://github.com/brandingbrand/flagship/wiki/Signing-Your-Apps)
+* [Using React Native Permissions v2](https://github.com/brandingbrand/flagship/wiki/Using-React-Native-Permissions-v2)
+* [Using SSL Certificate Pinning](https://github.com/brandingbrand/flagship/wiki/SSL-Pinning-with-FSNetwork)
 
 **Major Releases**
 * [Flagship 9](https://github.com/brandingbrand/flagship/wiki/Flagship-9)
