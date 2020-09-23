@@ -27,6 +27,8 @@ The full blog post can be found here: https://reactnative.dev/blog/2020/07/06/ve
 ## Upgrading to RN 0.63
 
 **To support RN 0.63 and its dependencies, please update your project's dependencies to the following where applicable:**
+
+* "typescript": "^4.0.2"
 * "@babel/core": "~7.8.4"
 * "react": "^16.13.1"
 * "react-native": "^0.63.2"
@@ -175,6 +177,12 @@ NSUserTrackingUsageDescription
 Permissions v2 has an updated API which is described in their README: https://github.com/react-native-community/react-native-permissions#api
 
 Note that you must now request/check iOS and Android permissions separately. Also note that they updated the constants for the return values, including removing `UKNOWKN`. In v2, `UNAVAILABLE` means that the user's device doesn't support the permission, `DENIED` means that the permission is not enabled but can be requested, `GRANTED` means that a permission has been enabled, and `BLOCKED` means that a user has to manually re-enable the permission in their settings.
+
+# TypeScript 4
+
+Flagship 10 upgrades TypeScript to version 4. You can view the full list of features in Microsoft's blog post: https://devblogs.microsoft.com/typescript/announcing-typescript-4-0/
+
+While TypeScript 4 doesn't have any substantial breaking changes (only a few edge cases are affected), expect to see some TypeScript errors in your project as TS 4's more robust checks may catch errors that were ignored before.
 
 # Fastlane Updates
 
