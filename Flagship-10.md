@@ -185,6 +185,26 @@ Flagship 10 upgrades TypeScript to version 4. You can view the full list of feat
 
 While TypeScript 4 doesn't have any substantial breaking changes (only a few edge cases are affected), expect to see some TypeScript errors in your project as TS 4's more robust checks may catch errors that were ignored before.
 
+# Tcomb Form Deprecations
+
+The Flagship team is preparing to remove `tcomb-form-native` and form components built with it in Flagship 11. `tcomb-form-native` is a complex, poorly-documented library and Flagship's `Form` wrapper adds an additional layer of complexity.
+
+Going forward, forms within Flagship will be written with [Formik](https://formik.org), a form library built from the ground up for React and React Native. The team is working on providing Formik versions of many of the existing forms.
+
+**The following components have been marked deprecated in Flagship 10 and will be removed in Flagship 11:**
+* Form
+* AddressForm
+* CMSFeedback
+* ChangePasswordComponent
+* CreditCardForm
+* EmailForm
+* StatefulTextbox
+* LoginForm
+* PromoForm
+* RegistrationForm
+* SingleLineForm
+* UpdateNameOrEmail
+
 # Fastlane Updates
 
 https://github.com/brandingbrand/flagship/pull/1288
