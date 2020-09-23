@@ -100,3 +100,7 @@ This also removes the :beta lanes from the Fastfiles, as these attempted to uplo
 # SSL Certificate Pinning
 
 Flagship 10 upgrades FSNetwork to support SSL Certificate Pinning. For setup and usage instructions, please refer to our wiki page on the subject: https://github.com/brandingbrand/flagship/wiki/SSL-Pinning-with-FSNetwork
+
+# Multiple iOS Targets
+
+Flagship 10 introduces support for adding multiple targets to iOS projects. Please refer to the following wiki for details: https://github.com/brandingbrand/flagship/wiki/Initializing-Multiple-Xcode-Targets
