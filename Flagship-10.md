@@ -1,5 +1,35 @@
 # NOTE: This document represents a future release and should not be relied upon until this message is removed and the release has been published
 
+# React Native 0.63
+
+Flagship 10 upgrades React Native from 0.62 to 0.63. This upgrade introduces several new features, but unlike the upgrade from 0.59 to 0.60, does not require substantial changes to projects that use Flagship. Some highlights:
+
+* Android SDK targets API 29
+* LogBox: brand new interface to display errors and warnings in development
+* New Pressable component
+* Native system colors exposed to RN
+
+The full blog post can be found here: https://reactnative.dev/blog/2020/07/06/version-0.63
+
+## Upgrading to RN 0.63
+
+**To support RN 0.63 and its dependencies, please update your project's dependencies to the following where applicable:**
+* "@babel/core": "~7.8.4"
+* "react": "^16.13.1"
+* "react-native": "^0.63.2"
+* "@react-native-community/cli-platform-android": "^4.7.0"
+* "@react-native-community/cli-platform-ios": "^4.7.0"
+* "@react-native-community/cli": "^4.7.0"
+* "@types/react-native": "^0.63.18"
+* "babel-jest": "^25.1.0"
+* "babel-loader": "~8.0.6"
+* "jest": "^25.1.0"
+* "metro-react-native-babel-preset": "^0.59.0"
+* "react-native-web": "^0.13.12"
+
+**You should remove the following dependency from your project:**
+* "@babel/runtime": "~7.5.5"
+
 # React Native Navigation v6
 
 Flagship 10 upgrades React Native Navigation from v4 to v6; this is required to support iOS 14. The upgrade is mainly behind-the-scenes; you'll likely only need to upgrade your dependency to support this version:
