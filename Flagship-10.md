@@ -6,14 +6,11 @@
   * [Upgrading to RN 0.63](#upgrading-to-rn-063)
 - [React Native Navigation v6](#react-native-navigation-v6)
 - [React Native Permissions v2](#react-native-permissions-v2)
-  * [1. Update Dependency](#1-update-dependency)
-  * [2. Add New Config Property](#2-add-new-config-property)
-  * [3. Remove Duplicate Usage Descriptions](#3-remove-duplicate-usage-descriptions)
-  * [4. Update Code](#4-update-code)
 - [TypeScript 4](#typescript-4)
 - [Tcomb Form Deprecations](#tcomb-form-deprecations)
 - [Fastlane Updates](#fastlane-updates)
 - [SSL Certificate Pinning](#ssl-certificate-pinning)
+- [Multiple iOS Targets](#multiple-ios-targets)
 
 # React Native 0.63
 
