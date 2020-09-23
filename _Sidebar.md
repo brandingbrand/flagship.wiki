@@ -12,6 +12,7 @@
 * [Signing Your Apps](https://github.com/brandingbrand/flagship/wiki/Signing-Your-Apps)
 * [Using React Native Permissions v2](https://github.com/brandingbrand/flagship/wiki/Using-React-Native-Permissions-v2)
 * [Using SSL Certificate Pinning](https://github.com/brandingbrand/flagship/wiki/SSL-Pinning-with-FSNetwork)
+* [Initializing Multiple Xcode Targets](https://github.com/brandingbrand/flagship/wiki/Initializing-Multiple-Xcode-Targets)
 
 **Major Releases**
 * [Flagship 9](https://github.com/brandingbrand/flagship/wiki/Flagship-9)
