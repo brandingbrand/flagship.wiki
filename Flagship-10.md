@@ -1,5 +1,18 @@
 # NOTE: This document represents a future release and should not be relied upon until this message is removed and the release has been published
 
+**Contents**
+
+- [React Native 0.63](#react-native-063)
+  * [Upgrading to RN 0.63](#upgrading-to-rn-063)
+- [React Native Navigation v6](#react-native-navigation-v6)
+- [React Native Permissions v2](#react-native-permissions-v2)
+  * [1. Update Dependency](#1-update-dependency)
+  * [2. Add New Config Property](#2-add-new-config-property)
+  * [3. Remove Duplicate Usage Descriptions](#3-remove-duplicate-usage-descriptions)
+  * [4. Update Code](#4-update-code)
+- [Fastlane Updates](#fastlane-updates)
+- [SSL Certificate Pinning](#ssl-certificate-pinning)
+
 # React Native 0.63
 
 Flagship 10 upgrades React Native from 0.62 to 0.63. This upgrade introduces several new features, but unlike the upgrade from 0.59 to 0.60, does not require substantial changes to projects that use Flagship. Some highlights:
