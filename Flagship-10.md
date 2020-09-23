@@ -67,6 +67,8 @@ Update your react-native-permissions dependency in package.json to the latest av
 "react-native-permissions": "^2.0.0"
 ```
 
+You can remove the dependency for `@types/react-native-permissions` as the TypeScript definitions are now contained within the main package.
+
 ## 2. Add New Config Property
 
 Flagship adds a new config property called "permissions". An example of the format is as follows:
