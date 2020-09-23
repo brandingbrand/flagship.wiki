@@ -10,6 +10,7 @@
   * [2. Add New Config Property](#2-add-new-config-property)
   * [3. Remove Duplicate Usage Descriptions](#3-remove-duplicate-usage-descriptions)
   * [4. Update Code](#4-update-code)
+- [TypeScript 4](#typescript-4)
 - [Fastlane Updates](#fastlane-updates)
 - [SSL Certificate Pinning](#ssl-certificate-pinning)
 
