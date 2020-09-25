@@ -23,6 +23,8 @@ Flagship 10 upgrades React Native from 0.62 to 0.63. This upgrade introduces sev
 
 The full blog post can be found here: https://reactnative.dev/blog/2020/07/06/version-0.63
 
+This release also supports Flipper, Facebook's open-source native app debugger. Read more [on the RN blog](https://reactnative.dev/blog/2020/03/26/version-0.62#flipper-by-default) and download the desktop application from the [Flipper website](https://fbflipper.com/). When you run Flipper the first time you'll be prompted to download a few additional libraries to support RN debugging.
+
 ## Upgrading to RN 0.63
 
 **To support RN 0.63 and its dependencies, please update your project's dependencies to the following where applicable:**
