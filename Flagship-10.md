@@ -10,9 +10,9 @@
   * [SSL Certificate Pinning](#ssl-certificate-pinning)
   * [Multiple iOS Targets](#multiple-ios-targets)
 - [Upgrading to Flagship 10](#upgrading-to-flagship-10)
-  * [Update These Dependencies (if in your project)](#update-these-dependencies--if-in-your-project-)
-  * [Change These Dependencies (if in your project)](#change-these-dependencies--if-in-your-project-)
-  * [Remove These Dependencies (if in your project)](#remove-these-dependencies--if-in-your-project-)
+  * [Update These Dependencies (if in your project)](#update-these-dependencies-if-in-your-project)
+  * [Change These Dependencies (if in your project)](#change-these-dependencies-if-in-your-project)
+  * [Remove These Dependencies (if in your project)](#remove-these-dependencies-if-in-your-project)
 
 # Features & Changes
 
