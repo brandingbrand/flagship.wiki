@@ -100,6 +100,7 @@ Flagship 10 introduces support for adding multiple targets to iOS projects. Plea
 * "jest": "^25.1.0"
 * "metro-react-native-babel-preset": "^0.59.0"
 * "react-native-web": "^0.13.12"
+* "@react-native-community/async-storage": "^1.9.0"
 * "react-native-navigation": "^6.0.0" (see section: [React Native Navigation v6](#react-native-navigation-v6))
 * "react-native-permissions": "^2.0.0" (see section: [React Native Permissions v2](#react-native-permissions-v2))
 
