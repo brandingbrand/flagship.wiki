@@ -5,6 +5,7 @@
   * [React Native Navigation v6](#react-native-navigation-v6)
   * [React Native Permissions v2](#react-native-permissions-v2)
   * [TypeScript 4](#typescript-4)
+  * [React Native Web 0.13](#react-native-web-013)
   * [Tcomb Form Deprecations](#tcomb-form-deprecations)
   * [Fastlane Updates](#fastlane-updates)
   * [SSL Certificate Pinning](#ssl-certificate-pinning)
@@ -66,6 +67,15 @@ Going forward, forms within Flagship will be written with [Formik](https://formi
 * RegistrationForm
 * SingleLineForm
 * UpdateNameOrEmail
+
+## React Native Web 0.13
+
+Support for react-native-web is updated from version 0.11 to version 0.13. Major changes include aligning with React Native, following modern React conventions, and cleaning up the code.
+
+Flagship has been updated to support RN Web 0.13, but you may have to take action within your project to update code to the latest APIs. Review the changelogs, especially the Breaking Changes sections, for more information.
+
+* [React Native Web 0.12](https://github.com/necolas/react-native-web/releases/tag/0.12.0)
+* [React Native Web 0.13](https://github.com/necolas/react-native-web/releases/tag/0.13.0)
 
 ## Fastlane Updates
 
