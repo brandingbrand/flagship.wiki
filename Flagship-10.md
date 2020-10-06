@@ -93,6 +93,23 @@ Flagship 10 upgrades FSNetwork to support SSL Certificate Pinning. For setup and
 
 Flagship 10 introduces support for adding multiple targets to iOS projects. Please refer to the following wiki for details: https://github.com/brandingbrand/flagship/wiki/Initializing-Multiple-Xcode-Targets
 
+## Custom Fields Support for Google Analytics
+
+The Google Analytics adapter for fsengage has been updated to support adding custom fields to analytics calls. For more information, please refer to the [fsengage README](https://github.com/brandingbrand/flagship/tree/develop/packages/fsengage#sending-custom-fields-to-google-analytics).
+
+```js
+analytics.impression.product({
+  component: 'ProductComponent',
+  properties: {
+    identifier: 'abc123',
+    name: 'Large Blue Pants',
+    gaQueryParams: { // <-- new
+      tcc: 'SALE45'
+    }
+  }
+});
+```
+
 # Upgrading to Flagship 10
 
 ## Update These Dependencies (if in your project)
@@ -121,3 +138,15 @@ Flagship 10 introduces support for adding multiple targets to iOS projects. Plea
 ## Remove These Dependencies (if in your project)
 
 * "@babel/runtime"
+
+## Updating Travis Configuration
+
+If you use Travis for CI, update your .travis.yml to support the newest frameworks:
+
+```
+node_js: '12' // or above
+```
+
+```
+osx_image: xcode12
+```
