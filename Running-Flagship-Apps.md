@@ -12,7 +12,7 @@
   * [Web](#web)
     + [Development](#web-development)
     + [Production](#web-production)
-    + [Server-side Rendering](#web-ssr)
+    + [Server-side Rendering](#server-side-rendering)
 
 # Step 1: Yarn
 
@@ -148,6 +148,8 @@ If you need to proxy api requests, you can run a seperate server which will hand
 You can also build the application for production mode, which will compile everything into the /web-compiled folder. This can be served directly by running `start-prod` inside the /web folder, or you can run it with proxy support with `server-prod`.
 
 ### Server-side Rendering
+
+_Available in Flagship 10.0.0+_
 
 Once you've built for production, you can also compile your application to be rendered server-side by running `build-ssr` inside the /web folder. This will build a function that you can pass an Express application into which will add middleware routes for each of your screens, which will wind up as /web/ssr-build/attachSSR.js. For it to build this, you'll need to create a ssr.ts file inside your /src folder. This will look the same as your index.web.ts file, but replace these lines:
 ```
