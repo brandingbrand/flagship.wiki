@@ -9,6 +9,10 @@
   * [Android](#android)
     + [Emulator](#emulator)
     + [Physical Device](#physical-device-1)
+  * [Web](#web)
+    + [Development](#web-development)
+    + [Production](#web-production)
+    + [Server-side Rendering](#web-ssr)
 
 # Step 1: Yarn
 
@@ -127,3 +131,70 @@ This will launch the app in the emulator and automatically run TSC whenever your
     * If the device is listed as "device" debugging should be ready to go.
 
 Once your device is set up for development, the process is the same as running on an emulator: run `./node_modules/.bin/react-native run-android` or `yarn run android` and the app will run on your connected Android device. Note that if you use `run-android` you'll need to manually run `tsc` whenever you make a change to your code.
+
+## Web
+
+When running for web, you'll need to make sure that your application has been initialized for web so that the /web folder has been generated. You can do this by running `flagship init web`.
+
+### Development
+
+Running in development mode will compile your application and serve it immediately, updating as you make changes. You can do this by running `yarn start` inside of the /web folder. Generally this is done with a script in your package.json that looks like:
+`"compile-web": "(test -d 'web' || flagship init web) && cd ./web/ && yarn start"`
+
+If you need to proxy api requests, you can run a seperate server which will handle that with `yarn server-dev` inside of the /web folder.
+
+### Production
+
+You can also build the application for production mode, which will compile everything into the /web-compiled folder. This can be served directly by running `start-prod` inside the /web folder, or you can run it with proxy support with `server-prod`.
+
+### Server-side Rendering
+
+Once you've built for production, you can also compile your application to be rendered server-side by running `build-ssr` inside the /web folder. This will build a function that you can pass an Express application into which will add middleware routes for each of your screens, which will wind up as /web/ssr-build/attachSSR.js. For it to build this, you'll need to create a ssr.ts file inside your /src folder. This will look the same as your index.web.ts file, but replace these lines:
+```
+const app = new FSApp(webConfig);
+export default app;
+```
+with:
+```
+export default function(app: any, options?: SSROptions): void {
+  attachSSR(app, webConfig, options);
+}
+```
+
+To share data that you've loaded server-side with your client-side application, you'll also want to add this to your index.web.ts file before calling `new FSApp` to initialize redux with that data:
+
+```
+// @ts-ignore May be set by SSR
+if (window.initialState) {
+  webConfig.initialState = {
+    ...webConfig.initialState,
+    // @ts-ignore
+    ...window.initialState
+  };
+}
+```
+
+Once you've built for both production and server-side rendering, you can either use it with your own Express app or run `server-ssr` inside the /web folder to run your application with proxy and server-side-rendering support.
+
+By default, your screens will be served at /_s/{screenname}, but can be overridden by setting a static `path` string on the screen.
+
+If you want to load some data specifically for the screen, add a static `loadInitialData` function to it of the form:
+
+`(data: FSAppTypes.SSRData, req: Express.Request) => Promise<FSAppTypes.SSRData>`
+
+where data is the initialState from the application configuration and a variables object, and returns a Promise including an update of that. req is the Express request object, in case there is any information you need to pull out of it.
+
+If you have a screen where you want it to skip being rendered server-side and you want your Express application to handle it instead, set a static `instantNext` value to `true`. If you need some sort of logic based on the responses from loadInitialData or anything else, you can specify `shouldNext`, which takes this form:
+
+(data: FSAppTypes.SSRData, req: Express.Request) => Promise<boolean>
+
+and should return true if you want to abort rendering and call `next` instead.
+
+You can also specify a `cache` number for how long a screen's responses should be cached.
+
+
+For data that should be loaded more globally, you'll want to specify cachedData and/or uncachedData functions in your application configuration. These take the form:
+
+`(initialData: FSAppTypes.SSRData, req?: Express.Request): Promise<FSAppTypes.SSRData>`
+
+and are run both server-side and client-side, where req is undefined client-side. The exception is that uncachedData is not run server-side for cached pages, so should contain any requests for user-specific data, like account or cart data.
