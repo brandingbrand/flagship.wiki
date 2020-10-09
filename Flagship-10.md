@@ -1,19 +1,26 @@
-**Contents**
+## **Contents**
 
 - [Features & Changes](#features---changes)
   * [React Native 0.63](#react-native-063)
   * [React Native Navigation v6](#react-native-navigation-v6)
   * [React Native Permissions v2](#react-native-permissions-v2)
   * [TypeScript 4](#typescript-4)
-  * [React Native Web 0.13](#react-native-web-013)
   * [Tcomb Form Deprecations](#tcomb-form-deprecations)
+  * [React Native Web 0.13](#react-native-web-013)
   * [Fastlane Updates](#fastlane-updates)
   * [SSL Certificate Pinning](#ssl-certificate-pinning)
   * [Multiple iOS Targets](#multiple-ios-targets)
+  * [Custom Fields Support for Google Analytics](#custom-fields-support-for-google-analytics)
+  * [Server-Side Rendering](#server-side-rendering)
 - [Upgrading to Flagship 10](#upgrading-to-flagship-10)
-  * [Update These Dependencies (if in your project)](#update-these-dependencies-if-in-your-project)
-  * [Change These Dependencies (if in your project)](#change-these-dependencies-if-in-your-project)
-  * [Remove These Dependencies (if in your project)](#remove-these-dependencies-if-in-your-project)
+  * [1. Update These Dependencies (if in your project)](#1-update-these-dependencies--if-in-your-project-)
+  * [2. Change These Dependencies (if in your project)](#2-change-these-dependencies--if-in-your-project-)
+  * [3. Remove These Dependencies (if in your project)](#3-remove-these-dependencies--if-in-your-project-)
+  * [4. Update React Native Permissions](#4-update-react-native-permissions)
+  * [5. Audit react-native-web API Changes](#5-audit-react-native-web-api-changes)
+  * [6. Update Travis Configuration](#6-update-travis-configuration)
+
+***
 
 # Features & Changes
 
@@ -110,11 +117,15 @@ analytics.impression.product({
 });
 ```
 
+## Server-Side Rendering
+
+Flagship 10 includes enhanced support for running fsweb projects with server-side rendering. Documentation on adding this functionality to Flagship web projects can be found in the [Running Flagship Apps](https://github.com/brandingbrand/flagship/wiki/Running-Flagship-Apps#server-side-rendering) guide.
+
 # Upgrading to Flagship 10
 
-## Update These Dependencies (if in your project)
+## 1. Update These Dependencies (if in your project)
 
-* "typescript": "^4.0.2" (see section: [TypeScript 4](#typescript-4))
+* "typescript": "^4.0.2"
 * "@babel/core": "~7.8.4"
 * "react": "^16.13.1"
 * "react-native": "^0.63.2" (see section: [React Native 0.63](#react-native-063))
@@ -131,15 +142,31 @@ analytics.impression.product({
 * "react-native-navigation": "^6.0.0" (see section: [React Native Navigation v6](#react-native-navigation-v6))
 * "react-native-permissions": "^2.0.0" (see section: [React Native Permissions v2](#react-native-permissions-v2))
 
-## Change These Dependencies (if in your project)
+## 2. Change These Dependencies (if in your project)
 
 * "tcomb-form-native" ==> "@brandingbrand/tcomb-form-native": "^0.6.20"
 
-## Remove These Dependencies (if in your project)
+## 3. Remove These Dependencies (if in your project)
 
 * "@babel/runtime"
 
-## Updating Travis Configuration
+## 4. Update React Native Permissions
+
+If your project uses react-native-permissions, you need to upgrade to version 2. See [our wiki page](https://github.com/brandingbrand/flagship/wiki/Using-React-Native-Permissions-v2) for full instructions, but to summarize:
+
+1. Update the version number of react-native-navigation in package.json to ^2.0.0
+2. Update your project's env files to list the permissions your project needs to support
+3. Update your project's envs to remove hardcoded usage descriptions related to permissions
+4. Update your code to adhere to the new request and response schemes in the version 2 API.
+
+## 5. Audit react-native-web API Changes
+
+As noted, react-native-web has been bumped to include two major new releases. If your project uses web, review the changelog to verify that you're not using any features that have changed or been removed:
+
+* [React Native Web 0.12](https://github.com/necolas/react-native-web/releases/tag/0.12.0)
+* [React Native Web 0.13](https://github.com/necolas/react-native-web/releases/tag/0.13.0)
+
+## 6. Update Travis Configuration
 
 If you use Travis for CI, update your .travis.yml to support the newest frameworks:
 
