@@ -188,7 +188,7 @@ where data is the initialState from the application configuration and a variable
 
 If you have a screen where you want it to skip being rendered server-side and you want your Express application to handle it instead, set a static `instantNext` value to `true`. If you need some sort of logic based on the responses from loadInitialData or anything else, you can specify `shouldNext`, which takes this form:
 
-(data: FSAppTypes.SSRData, req: Express.Request) => Promise<boolean>
+`(data: FSAppTypes.SSRData, req: Express.Request) => Promise<boolean>`
 
 and should return true if you want to abort rendering and call `next` instead.
 
