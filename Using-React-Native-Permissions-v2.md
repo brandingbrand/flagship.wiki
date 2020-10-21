@@ -19,7 +19,7 @@ Flagship adds a new config property called "permissions". An example of the form
   "ios": {
     LOCATION_WHEN_IN_USE: "Usage description for location when in use",
     REMINDERS: "Usage description for reminders"
-  }
+  },
   "android": [
     ACCESS_FINE_LOCATION,
     CAMERA
