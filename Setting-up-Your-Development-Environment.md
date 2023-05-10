@@ -14,7 +14,7 @@ Homebrew is a popular package manager for Mac OS and is utilized as part of Reac
 
 # React Native, Xcode, and Android Studio
 
-We recommend following React Native's [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html) guide for installing all necessary applications and frameworks.
+We recommend following React Native's [Getting Started](https://reactnative.dev/docs/environment-setup) guide for installing all necessary applications and frameworks.
 
 1. Click the "React Native CLI Quickstart" tab
 1. Select the tab corresponding to your development machine's OS: macOS, Windows, or Linux
@@ -25,8 +25,6 @@ We recommend following React Native's [Getting Started](https://facebook.github.
 ![image](https://user-images.githubusercontent.com/2915629/64447074-7ce55c00-d0a8-11e9-9e3e-bc604d4421f7.png)
 
 Once complete, please verify that you have all of the necessary software installed:
-
-✔ Yarn
 
 ✔ Node
 
@@ -43,6 +41,18 @@ Once complete, please verify that you have all of the necessary software install
 ✔ Android SDK (Android development)
 
 ✔ Android Studio (Android development)
+
+# NVM
+
+NVM (short for Node Version Manager) is a command-line manager that allows you to quickly install and switch between multiple versions of Node.
+
+To install, follow their installation instructions: https://github.com/nvm-sh/nvm#install--update-script
+
+To run Flagship 10 & 11 apps you'll need Node 14: `nvm install 14`
+
+# Yarn
+
+We use Yarn for installing and managing NPM dependencies within our projects. Once you have installed Node with the above instructions, simply run `npm install -g yarn` to install Yarn.
 
 # Xcode Configuration
 
