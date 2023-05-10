@@ -1,6 +1,8 @@
 **Contents**
 - [Homebrew](#homebrew)
 - [React Native, Xcode, and Android Studio](#react-native--xcode--and-android-studio)
+- [NVM](#nvm)
+- [Yarn](#yarn)
 - [Xcode Configuration](#xcode-configuration)
 - [iOS Simulator](#ios-simulator)
 - [CocoaPods](#cocoapods)
