@@ -1,4 +1,4 @@
-#Legacy Documentation
+# Legacy Documentation
 
 The following is the documentation for Flagship 11 and later. For current docs visit [https://brandingbrand.github.io/flagship/](https://brandingbrand.github.io/flagship/).
 
