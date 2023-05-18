@@ -1,3 +1,7 @@
+#Legacy Documentation
+
+The following is the documentation for Flagship 11 and later. For current docs visit [https://brandingbrand.github.io/flagship/](https://brandingbrand.github.io/flagship/).
+
 # Start Here
 
 To learn more about the technical design of Flagship, please refer to [A Technical Introduction to Flagship](https://github.com/brandingbrand/flagship/wiki/A-Technical-Introduction-to-Flagship)
