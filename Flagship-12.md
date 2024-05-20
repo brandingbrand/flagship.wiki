@@ -285,3 +285,6 @@ declare const android: (config: Config & CodePluginAppIcon) => Promise<void>;
 There are a number of ways to compile / bundle your TypeScript to JavaScript. In this monorepo, [**microbundle**](https://www.npmjs.com/package/microbundle) is utilized to compile and bundle TypeScript into JavaScript.
 
 A very simple plugin that can be used as inspiration to generate your own plugin is the local plugin [**example**](https://github.com/brandingbrand/flagship/tree/feat/flagship-12/apps/react-native/.coderc/plugins/plugin-local) - the only difference being that if you are distrbuting this package to npm you would not persist the `dist` directory. If you are making a local plugin, you should persist the `dist` directory. It's strongly recommended that each plugin have it's own set of unit tests than can be run via [**jest**](https://jestjs.io/).
+
+# Additional Documentation
+[Find the full documentation for Flagship 12 here](https://github.com/brandingbrand/flagship/tree/%40brandingbrand/code-core%4012.0.1/docs/src/pages/en).
