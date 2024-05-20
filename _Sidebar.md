@@ -15,6 +15,8 @@
 * [Initializing Multiple Xcode Targets](https://github.com/brandingbrand/flagship/wiki/Initializing-Multiple-Xcode-Targets)
 
 **Major Releases**
+* [Flagship 12](https://github.com/brandingbrand/flagship/wiki/Flagship-12)
+* [Flagship 11](https://github.com/brandingbrand/flagship/wiki/Flagship-11)
 * [Flagship 10](https://github.com/brandingbrand/flagship/wiki/Flagship-10)
 * [Flagship 9](https://github.com/brandingbrand/flagship/wiki/Flagship-9)
 * [Flagship 8](https://github.com/brandingbrand/flagship/wiki/Flagship-8)
